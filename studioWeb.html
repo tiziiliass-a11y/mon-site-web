@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <header>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, inital-scale=1.0">
+        <title>Les ateliers du web</title>
+        <style type="text/css">
+        header nav{
+            display:flex;
+            gap: 40px;
+            justify-content: space-around;
+            width:40%;
+           
+
+
+        }
+        header nav a{
+            color:aliceblue;
+            text-decoration: none;
+        }
+        h2{
+            color:aliceblue;
+            font-weight:bolder;
+            margin-left:15px;
+        }
+        header{
+            display:flex;
+            justify-content: space-between;
+            background-color:rgb(5, 8, 80);
+            align-items: center;
+            border-radius: 15px;
+            
+        }
+        h1{
+            text-align: center;
+        }
+        .A{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            width:400px;
+            height:300px;
+            text-align:center;
+            border:1px solid none;
+            border-radius: 15px;
+            box-shadow: 6px 6px rgb(241, 227, 227);
+            font-size:30px;
+            transition: all .7s;
+        }
+        .A:hover{
+            transform: translate(-20px);
+        }
+        .A:first-of-type{
+            background-color: aquamarine;
+        }
+        .A:nth-of-type(2){
+            background-color: rgb(175, 175, 226);
+        }
+        .A:last-of-type{
+            background-color: rgb(156, 108, 108);
+        }
+
+        section{
+            display:flex;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        
+
+        </style>
+    </header>
+    <body>
+        <header>
+            <h2>Studio Web</h2>
+            <nav>
+                <a href="#">Accueil</a>
+                <a href="#">Ateliers</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <h1>Nos ateliers</h1>
+            <section>
+                <div class="A">
+                    <article>
+                        <h3>HTML</h3>
+                        <p>Structure une page</p>
+                    </article>
+                </div>
+                <div class="A">
+                    <article>
+                        <h3>CSS</h3>
+                        <p>Styliser une interface</p>
+                    </article>
+                </div>
+                <div class="A" >
+                     <article>
+                        <h3>Flexbox</h3>
+                        <p>Aligner les elements</p>
+                     </article> 
+                </div>
+            </section>
+
+
+        </main>
+    </body>
+</html>

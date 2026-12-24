@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>activité</title>
+        <style type="text/css">
+            .container{
+                width:70vw;
+                min-height:80vh;
+                border-radius:10px;
+                background-color: rgb(227, 222, 250);
+                padding:20px;
+                margin-inline: auto;
+                margin-top: 35px;
+            }
+            .rangee{
+                display:flex;
+                gap:16px;
+                justify-content:center;
+                margin-top:40px;
+                font-size: larger;
+            }
+            h1{
+                text-align: center;
+            }
+            .carte{
+                width:200px;
+                height:300px;
+                display:flex;
+                flex-direction:column;
+                justify-content: center;
+                align-items: center;
+                border-radius: 10px;
+                transition:transform 0.3s ease,box-shadow 0.3s ease;
+                
+
+            }
+            .carte:hover{
+                transform: translateY(-12px);
+                box-shadow: 3px 3px 10px 5px gray;
+            }
+            .carte:first-of-type{
+                background-color: oklab(87.118% -0.12265 0.05357);
+            }
+            .carte:nth-of-type(2){
+                background-color:rgb(253, 213, 164)
+            }
+            .carte:last-of-type{
+                background-color: rgb(209, 165, 251);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <main>
+                    <h1>Choisir une activité</h1>
+                   <section class="rangee">
+                        <article class="carte">
+                            <h3>Photo</h3>
+                            <p>Portrait</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Dessin</h3>
+                            <p>Croquis</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Code</h3>
+                            <p>Mini-site</p>
+                        <article>
+                   </section>
+            </main>
+        </div>
+    </body>
+</html>
